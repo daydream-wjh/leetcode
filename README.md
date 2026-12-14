@@ -1,5 +1,7 @@
 # leetcode
 
+[![访客统计](https://visitor-badge.laobi.icu/badge?page_id=daydream-wjh.leetcode&left_text=Visitors&logo=github)](#访客统计)
+
 > 力扣刷题笔记：202 道 LeetCode + 18 道卡码网 ACM 模式题，按 13 个主题整理的可检索题库
 
 ## 项目简介
@@ -414,3 +416,14 @@ leetcode/
 - **没有复杂度标注**：202 道题里只有 2 处写了时间/空间复杂度，作为「笔记」用途偏薄。
 - **无单元测试**：正确性靠 `main` 里手写的一组数据和 `println` 目测，回归时无法自动验证。
 - **历史遗留**：早期文件（2024/7—8 月）里存在未使用的 import 和注释掉的旧代码块，例如 `Kama99`、`Kama105` 里大段 `/* ... */` 包起来的废弃实现。
+
+## 访客统计
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/visitor-stats/visitor-trend-dark.svg">
+  <img alt="访客趋势折线图：GitHub 官方流量统计的每日页面浏览量与独立访客数" src="docs/assets/visitor-stats/visitor-trend-light.svg" width="860">
+</picture>
+
+折线图数据来自 GitHub 官方 Traffic API：蓝线是每日页面浏览量（PV），橙线是每日独立访客数（UV，按日去重）。GitHub 只保留最近 14 天明细，[GitHub Actions 工作流](.github/workflows/visitor-stats.yml)每天把最新数据合并进[仓库内历史记录](docs/assets/visitor-stats/history.json)，再绘制成最近 30 天的趋势图（不足 30 天时展示已有全部天数）。
+
+顶部访客徽章由第三方按图片加载次数计数，与这里的 GitHub 官方流量口径不同，两者数值会有差异；徽章与图表都只与仓库页面有关。
